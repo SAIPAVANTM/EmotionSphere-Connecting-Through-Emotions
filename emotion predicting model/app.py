@@ -6,6 +6,8 @@ import numpy as np
 import torch
 from transformers import AutoModelForSequenceClassification, AutoTokenizer
 
+import utils.transport
+import utils.session
 app = Flask(__name__)
 
 # Directory to save uploaded images
